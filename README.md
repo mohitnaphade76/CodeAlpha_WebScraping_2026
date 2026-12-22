@@ -1,54 +1,30 @@
 
-# CodeAlpha - Task 1: Web Scraping
+# Task 2 - Exploratory Data Analysis (EDA)
 
 ## Project Overview
-This project demonstrates data extraction using Python through API-based and HTML-based web scraping.
+This project performs Exploratory Data Analysis on the Titanic dataset.
 
-## Technologies Used
+## Tools & Libraries
 - Python
-- Requests
-- BeautifulSoup
 - Pandas
+- Matplotlib
+- Seaborn
 
-## Project 1: E-commerce Product Scraping
-Extracted product information from DummyJSON.
+## Analysis Performed
+- Dataset overview
+- Missing values analysis
+- Statistical summary
+- Survival count analysis
+- Age distribution visualization
 
-Data collected:
-- Product Name
-- Category
-- Price
-- Rating
-- Stock
-
-Output: products.csv
-
-Total Records: 100
-
-## Project 2: HTML Web Scraping
-Extracted quotes from Quotes to Scrape using BeautifulSoup.
-
-Data collected:
-- Quote
-- Author
-- Tags
-
-Output: scraped_quotes.csv
-
-Total Records: 10
+## Visualizations
+- Survival Count
+- Age Distribution
 
 ## How to Run
+Run this command from the project root:
 
-Install dependencies:
+python Task_2_EDA/eda_analysis.py
 
-pip install requests beautifulsoup4 pandas
-
-Run product scraper:
-
-python Task_1_Web_Scraping/web_scraping.py
-
-Run HTML scraper:
-
-python Task_1_Web_Scraping/html_scraping.py
-
-## Conclusion
-Successfully collected and stored structured data using Python scraping techniques in CSV format.
+## Dataset
+Titanic Dataset (CSV)
